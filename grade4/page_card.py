@@ -4,7 +4,7 @@ import time
 
 import streamlit as st
 
-from app_core import (
+from grade4.app_core import (
     esc,
     fmt_clock,
     fmt_duration,
@@ -13,8 +13,8 @@ from app_core import (
     section_title,
     stat_strip,
 )
-from data import MOCK_SIZE, PREP_QUESTIONS, PREP_SIZE
-from mock_state import mock_duration_seconds
+from grade4.data import MOCK_SIZE, PREP_QUESTIONS, PREP_SIZE
+from grade4.mock_state import mock_duration_seconds
 
 
 def _best_attempt():

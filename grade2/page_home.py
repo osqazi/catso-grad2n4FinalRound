@@ -4,7 +4,7 @@ import time
 
 import streamlit as st
 
-from app_core import (
+from grade2.app_core import (
     fmt_clock,
     fmt_duration,
     footer_note,
@@ -13,8 +13,8 @@ from app_core import (
     section_title,
     stat_strip,
 )
-from data import EXAM_SECONDS, MOCK_SIZE, PREP_SIZE, TOPICS
-from mock_state import mock_duration_seconds
+from grade2.data import EXAM_SECONDS, MOCK_SIZE, PREP_SIZE, TOPICS
+from grade2.mock_state import mock_duration_seconds
 
 
 def _hero() -> None:

@@ -7,7 +7,7 @@ from textwrap import dedent
 
 import streamlit as st
 
-from data import TOPIC_BY_KEY
+from grade4.data import TOPIC_BY_KEY
 
 SESSION_DEFAULTS = {
     "page": "card",

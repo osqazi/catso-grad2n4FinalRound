@@ -4,7 +4,7 @@ import time
 
 import streamlit as st
 
-from app_core import (
+from grade2.app_core import (
     esc,
     fmt_clock,
     fmt_duration,
@@ -15,14 +15,14 @@ from app_core import (
     stat_strip,
     topic_pill,
 )
-from data import (
+from grade2.data import (
     DURATION_OPTIONS,
     MOCK_COUNTS,
     MOCK_SIZE,
     TOPICS,
 )
-from mock_state import mock_duration_seconds, start_mock, submit_mock
-from mock_result import render_result
+from grade2.mock_state import mock_duration_seconds, start_mock, submit_mock
+from grade2.mock_result import render_result
 
 
 

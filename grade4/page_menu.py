@@ -2,7 +2,7 @@
 
 import streamlit as st
 
-from app_core import (
+from grade4.app_core import (
     esc,
     fmt_duration,
     goto,
@@ -10,7 +10,7 @@ from app_core import (
     section_title,
     stat_strip,
 )
-from data import MOCK_SIZE, PREP_QUESTIONS, PREP_SIZE, TOPICS
+from grade4.data import MOCK_SIZE, PREP_QUESTIONS, PREP_SIZE, TOPICS
 
 
 def _header() -> None:

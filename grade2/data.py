@@ -1,6 +1,6 @@
 """Single import point for all question data and exam configuration."""
 
-from topics import (
+from grade2.topics import (
     DURATION_OPTIONS,
     EXAM_SECONDS,
     MOCK_SIZE,
@@ -9,9 +9,9 @@ from topics import (
     TOPIC_KEYS,
     TOPICS,
 )
-from prep_questions_a import PREP_A
-from prep_questions_b import PREP_B
-from mock_questions import MOCK_QUESTIONS
+from grade2.prep_questions_a import PREP_A
+from grade2.prep_questions_b import PREP_B
+from grade2.mock_questions import MOCK_QUESTIONS
 
 PREP_QUESTIONS = PREP_A + PREP_B
 

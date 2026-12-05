@@ -5,8 +5,8 @@ import time
 
 import streamlit as st
 
-from app_core import now_label
-from data import MOCK_QUESTIONS, MOCK_SIZE
+from grade2.app_core import now_label
+from grade2.data import MOCK_QUESTIONS, MOCK_SIZE
 
 def mock_duration_seconds() -> int:
     minutes = int(st.session_state.get("mock_duration_minutes", 30))

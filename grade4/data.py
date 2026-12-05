@@ -1,6 +1,6 @@
 """Single import point for all Grade 4 question data and exam configuration."""
 
-from topics import (
+from grade4.topics import (
     DURATION_OPTIONS,
     EXAM_SECONDS,
     MOCK_SIZE,
@@ -9,12 +9,12 @@ from topics import (
     TOPIC_KEYS,
     TOPICS,
 )
-from prep_questions_a import PREP_A
-from prep_questions_b import PREP_B
-from prep_questions_c import PREP_C
-from prep_questions_d import PREP_D
-from prep_questions_e import PREP_E
-from mock_questions import MOCK_QUESTIONS
+from grade4.prep_questions_a import PREP_A
+from grade4.prep_questions_b import PREP_B
+from grade4.prep_questions_c import PREP_C
+from grade4.prep_questions_d import PREP_D
+from grade4.prep_questions_e import PREP_E
+from grade4.mock_questions import MOCK_QUESTIONS
 
 PREP_QUESTIONS = PREP_A + PREP_B + PREP_C + PREP_D + PREP_E
 

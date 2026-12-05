@@ -4,7 +4,7 @@ import time
 
 import streamlit as st
 
-from app_core import (
+from grade4.app_core import (
     esc,
     fmt_duration,
     goto,
@@ -12,8 +12,8 @@ from app_core import (
     options_html,
     stat_strip,
 )
-from data import MOCK_SIZE, TOPIC_BY_KEY
-from mock_state import mock_duration_seconds, reset_mock, score_attempt
+from grade4.data import MOCK_SIZE, TOPIC_BY_KEY
+from grade4.mock_state import mock_duration_seconds, reset_mock, score_attempt
 
 
 def _message(percent: int):

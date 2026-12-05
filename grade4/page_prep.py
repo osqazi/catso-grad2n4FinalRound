@@ -2,7 +2,7 @@
 
 import streamlit as st
 
-from app_core import (
+from grade4.app_core import (
     esc,
     goto,
     html_block,
@@ -12,7 +12,7 @@ from app_core import (
     stat_strip,
     topic_pill,
 )
-from data import PREP_QUESTIONS, PREP_SIZE, TOPIC_BY_KEY, TOPIC_KEYS, TOPICS
+from grade4.data import PREP_QUESTIONS, PREP_SIZE, TOPIC_BY_KEY, TOPIC_KEYS, TOPICS
 
 
 def _questions_for(topic_key: str):

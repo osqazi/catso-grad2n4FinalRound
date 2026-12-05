@@ -1,4 +1,10 @@
 """CATSO Grade 4 English Final Round Trainer - Streamlit entry point."""
+from pathlib import Path
+import sys
+
+PROJECT_ROOT = str(Path(__file__).resolve().parent.parent)
+if PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, PROJECT_ROOT)
 
 import streamlit as st
 
@@ -9,12 +15,12 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-from app_core import footer_note, init_state, inject_css  # noqa: E402
-from mock_state import auto_submit_if_expired  # noqa: E402
-from page_card import render_card  # noqa: E402
-from page_menu import render_menu  # noqa: E402
-from page_mock import render_mock  # noqa: E402
-from page_prep import render_prep  # noqa: E402
+from grade4.app_core import footer_note, init_state, inject_css  # noqa: E402
+from grade4.mock_state import auto_submit_if_expired  # noqa: E402
+from grade4.page_card import render_card  # noqa: E402
+from grade4.page_menu import render_menu  # noqa: E402
+from grade4.page_mock import render_mock  # noqa: E402
+from grade4.page_prep import render_prep  # noqa: E402
 
 
 def main() -> None:
