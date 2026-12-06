@@ -20,7 +20,7 @@ It is built from the full Grade 3–4 syllabus and the Grade 3–4 Drop Out Roun
 - Questions are different from the mock bank
 
 ### Practice Test & Blueprint
-- **30 fresh MCQs**, drawn from all 14 topics
+- A grade-isolated bank of **180 questions**: 72 official syllabus MCQs and 108 new questions for the same skills. Each 30-question attempt contains exactly 12 official and 18 new questions, drawn from the 14-topic blueprint; the next attempt avoids the immediately previous set.
 - **selectable 10–30-minute countdown** with automatic submission at `00:00`
 - **4 options per question**, one correct answer
 - **No negative marking**; score decides rank, completion time breaks ties

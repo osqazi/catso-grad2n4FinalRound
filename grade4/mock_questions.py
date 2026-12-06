@@ -78,18 +78,18 @@ MOCK_QUESTIONS = [
     {
         "id": "M09",
         "topic": "verbs",
-        "question": "Fill in the blank: \"Neither the teacher nor the students _____ satisfied with the result.\"",
+        "question": "The children _____ tired after the long walk.",
         "options": ["was", "were", "is", "has"],
         "answer": 1,
-        "explanation": "With neither...nor, the verb agrees with the nearer subject. Students is plural, so were is correct.",
+        "explanation": "Children is plural, so were agrees with the subject.",
     },
     {
         "id": "M10",
         "topic": "verbs",
-        "question": "Fill in the blank: \"By the time we arrived, the film _____.\"",
-        "options": ["has started", "had started", "starts", "was start"],
+        "question": "Yesterday, Rida _____ her grandmother a card.",
+        "options": ["writes", "wrote", "written", "writing"],
         "answer": 1,
-        "explanation": "The past perfect had started shows that the film started before another past action, our arrival.",
+        "explanation": "Wrote is the simple past tense of write, used for an action completed yesterday.",
     },
     {
         "id": "M11",

@@ -44,7 +44,7 @@ The 30-question mock follows this blueprint:
 - Tracks answered questions, correct answers, accuracy, topic completion and per-topic progress.
 
 ### 2. Practice Test & Blueprint
-- A **separate bank of 30 fresh MCQs**, so the mock is not a repeat of the preparation questions.
+- A grade-isolated bank of **95 questions**: 38 official syllabus MCQs and 57 new questions for the same skills. Each 30-question attempt contains exactly 12 official and 18 new questions, with the next attempt avoiding the immediately previous set.
 - Full exam rules: selectable 10–30-minute countdown, 4 options, automatic submission at 00:00, no negative marking.
 - Online clicking practice with radio-style option buttons, Previous / Next and a question map.
 - Guidance to read whole sentences carefully and watch for `NOT` questions.

@@ -23,6 +23,7 @@ SESSION_DEFAULTS = {
     "mock_auto": False,
     "mock_confirm": False,
     "mock_questions": [],
+    "mock_previous_question_ids": [],
     "mock_name": "Champion",
     "mock_recorded": False,
     "mock_duration_minutes": 30,

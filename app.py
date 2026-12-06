@@ -5,7 +5,7 @@ import streamlit as st
 
 st.set_page_config(page_title="CATSO English Final Round Trainer", page_icon="🏆", layout="wide", initial_sidebar_state="collapsed")
 ROOT_KEYS = {"selected_grade", "pending_grade", "grade2_session", "grade4_session"}
-APP_STATE_KEYS = ("page", "prep_topic", "prep_index", "prep_answers", "mock_started", "mock_submitted", "mock_answers", "mock_index", "mock_start", "mock_end", "mock_auto", "mock_confirm", "mock_questions", "mock_name", "mock_recorded", "mock_duration_minutes", "mock_duration_pending", "mock_duration_choice", "history", "mock_name_input")
+APP_STATE_KEYS = ("page", "prep_topic", "prep_index", "prep_answers", "mock_started", "mock_submitted", "mock_answers", "mock_index", "mock_start", "mock_end", "mock_auto", "mock_confirm", "mock_questions", "mock_name", "mock_recorded", "mock_duration_minutes", "mock_duration_pending", "mock_duration_choice", "history", "mock_name_input", "mock_previous_question_ids")
 
 
 def switch_grade(target: str) -> None:

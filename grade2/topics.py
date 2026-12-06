@@ -92,5 +92,17 @@ TOPICS = [
     },
 ]
 
+
+# Per-test topic plan (30 questions) and exact source split.
+MOCK_BLUEPRINT = {
+    "alphabet": 2, "nouns": 3, "plurals": 3, "pronouns": 2,
+    "verbs": 3, "adjectives": 2, "articles": 3, "prepositions": 3,
+    "punctuation": 2, "vocabulary": 3, "spelling": 2, "reading": 2,
+}
+OFFICIAL_QUOTA = {
+    "alphabet": 1, "nouns": 2, "plurals": 1, "pronouns": 1,
+    "verbs": 1, "adjectives": 1, "articles": 1, "prepositions": 1,
+    "punctuation": 1, "vocabulary": 2, "spelling": 0, "reading": 0,
+}
 TOPIC_BY_KEY = {topic["key"]: topic for topic in TOPICS}
 TOPIC_KEYS = [topic["key"] for topic in TOPICS]

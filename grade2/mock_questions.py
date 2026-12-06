@@ -173,10 +173,10 @@ MOCK_QUESTIONS = [
     {
         "id": "M20",
         "topic": "prepositions",
-        "question": "The car stopped _____ the gate.",
-        "options": ["near", "behind", "in", "under"],
+        "question": "The dog slept _____ a tree on a cool afternoon.",
+        "options": ["under", "behind", "near", "over"],
         "answer": 0,
-        "explanation": "Near means close to. The car stopped close to the gate.",
+        "explanation": "Under means below the tree. The dog slept beneath it.",
     },
     {
         "id": "M21",
@@ -245,7 +245,7 @@ MOCK_QUESTIONS = [
     {
         "id": "M28",
         "topic": "spelling",
-        "question": "Which spelling is correct?",
+        "question": "Select the correct spelling of the word for a small road vehicle.",
         "options": ["van", "vna", "nav", "vann"],
         "answer": 0,
         "explanation": "The correct spelling is van: v-a-n.",

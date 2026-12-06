@@ -6,7 +6,7 @@ import time
 import streamlit as st
 
 from grade2.app_core import now_label
-from grade2.data import MOCK_QUESTIONS, MOCK_SIZE
+from grade2.data import MOCK_QUESTIONS, MOCK_SIZE, MOCK_BLUEPRINT, OFFICIAL_QUOTA
 
 def mock_duration_seconds() -> int:
     minutes = int(st.session_state.get("mock_duration_minutes", 30))
@@ -34,7 +34,23 @@ def start_mock(duration_minutes: int | None = None) -> None:
     st.session_state.mock_duration_minutes = duration_minutes
     name = str(st.session_state.get("mock_name_input", "") or "").strip()
     st.session_state.mock_name = name or "Champion"
-    st.session_state.mock_questions = random.sample(MOCK_QUESTIONS, MOCK_SIZE)
+    previous_ids = set(st.session_state.get("mock_previous_question_ids", []))
+    selected = []
+    for topic, topic_count in MOCK_BLUEPRINT.items():
+        source_counts = (("official", OFFICIAL_QUOTA[topic]), ("new", topic_count - OFFICIAL_QUOTA[topic]))
+        for source, quota in source_counts:
+            if not quota:
+                continue
+            candidates = [q for q in MOCK_QUESTIONS
+                          if q["topic"] == topic and q["source"] == source and q["id"] not in previous_ids]
+            if len(candidates) < quota:
+                raise RuntimeError(f"Not enough {source} Grade-specific questions for {topic}.")
+            selected.extend(random.sample(candidates, quota))
+    random.shuffle(selected)
+    if len(selected) != MOCK_SIZE or sum(q["source"] == "official" for q in selected) != 12:
+        raise RuntimeError("Mock bank must provide 30 questions: 12 official and 18 new.")
+    st.session_state.mock_questions = selected
+    st.session_state.mock_previous_question_ids = [q["id"] for q in selected]
     st.session_state.mock_started = True
     st.session_state.mock_submitted = False
     st.session_state.mock_answers = {}
